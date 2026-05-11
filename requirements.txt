@@ -1,0 +1,10 @@
+boto3
+pandas
+pyspark
+delta-spark
+requests
+faker
+pytest
+great-expectations
+apache-airflow
+apache-airflow-providers-amazon
